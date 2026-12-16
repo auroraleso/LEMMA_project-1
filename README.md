@@ -32,3 +32,9 @@ The complete project with the code and the results can be found [**here**](https
 [LEMMA article 2](https://arxiv.org/abs/1905.05747): *Positron driven muon source for a muon collider.*\
 [Babayaga](https://www2.pv.infn.it/~hepcomplex/babayaga.html): BabaYaga Monte Carlo Event Generator.
 
+<details>
+<summary>🐾 Ask the muon expert</summary>
+
+The muon decayed before the meeting ended. A sensible career choice.
+
+</details>
