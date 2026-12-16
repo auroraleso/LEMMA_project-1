@@ -1,3 +1,5 @@
+<div align="center"><img src="docs/meow-hero.svg" width="100%" alt="Muon source Monte Carlo"/></div>
+
 # LEMMA project - Muon Source Monte Carlo simulation 
 High Level Programming - University of Padova 
 
@@ -29,3 +31,4 @@ The complete project with the code and the results can be found [**here**](https
 [PDG](https://pdg.lbl.gov/2021/AtomicNuclearProperties/): *Atomic and Nuclear Properties of Materials for more than 350 materials.*\
 [LEMMA article 2](https://arxiv.org/abs/1905.05747): *Positron driven muon source for a muon collider.*\
 [Babayaga](https://www2.pv.infn.it/~hepcomplex/babayaga.html): BabaYaga Monte Carlo Event Generator.
+
